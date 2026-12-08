@@ -1,0 +1,9 @@
+{
+  "name": "session",
+  "version": "1.0.0",
+  "description": "Ouvrir et clore une session de travail sans rien avoir à réexpliquer : start-session relit l'état du projet, end-session le met à jour.",
+  "author": { "name": "L'Agence Sauvage", "url": "https://lagencesauvage.com" },
+  "repository": "https://github.com/Facostarr/skills-session",
+  "license": "MIT",
+  "keywords": ["session", "reprise", "francais", "productivite"]
+}

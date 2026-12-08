@@ -1,0 +1,13 @@
+{
+  "name": "agence-sauvage",
+  "owner": { "name": "L'Agence Sauvage", "url": "https://lagencesauvage.com" },
+  "description": "Skills de L'Agence Sauvage pour Claude Code.",
+  "plugins": [
+    {
+      "name": "session",
+      "source": "./",
+      "description": "Ouvrir et clore une session de travail sans rien avoir à réexpliquer.",
+      "category": "productivity"
+    }
+  ]
+}
